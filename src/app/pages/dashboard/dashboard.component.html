@@ -1,0 +1,22 @@
+<div class="dashboard-container">
+    <h1 class="dashboard-title">Dashboard</h1>
+
+    <div class="stats-grid">
+        <app-stats-card *ngFor="let item of stats" [title]="item.title" [value]="item.value"
+            [change]="item.change"></app-stats-card>
+    </div>
+
+    <div class="charts-container">
+        <div class="chart-monthl-sales">
+            <app-chart-sales></app-chart-sales>
+        </div>
+
+        <div class="chart-pie-energy">
+            <app-chat-energy-consumption></app-chat-energy-consumption>
+        </div>
+    </div>
+
+    <div class="chart-section">
+        <app-chart-energy></app-chart-energy>
+    </div>
+</div>
